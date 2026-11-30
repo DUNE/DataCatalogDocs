@@ -42,6 +42,5 @@ Old Sam Documentation
 .. toctree::
 
    sam2metacat
-   metadatameaning
    OlderSam
     
