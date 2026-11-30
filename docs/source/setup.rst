@@ -18,17 +18,21 @@ metacat is a `ups` (SL7) and `spack` (AL9) product so you can get it by
     
   setup metacat
 
-or (AL9)
+or (AL9) - where it is part of the default environment so you likely don't need to do the following. 
 
 .. code-block:: bash
 
-  spack load metacat
+  spack load metacat 
   
-but you can also do a local install using the instructions at:
+
+Local setup instructions
+------------------------
+
+You can also do a local install (say, on your laptop) using the instructions at:
 
 https://fermitools.github.io/metacat
 
-Make certain you can point to the metacat server:
+If doing standalone make certain you can point to the metacat server:
 
 .. code-block:: bash
 
