@@ -53,5 +53,5 @@ jobs:
       #if: github.ref == 'refs/heads/main'
       with:
         folder: docs/build/html
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: docs/build/html
+        token: ${{ secrets.GITHUB_TOKEN }}
+        #folder: docs/build/html
