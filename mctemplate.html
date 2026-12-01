@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Template for minimal metadata for a Monte Carlo file &#8212; DataCatalogDocs 0.2 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="_static/nature.css" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css" />
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
+    <link rel="canonical" href="https://dune.github.io/DataCatalogDocs/mctemplate.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Template for minimal metadata for a Monte Carlo file</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="template-for-minimal-metadata-for-a-monte-carlo-file">
+<h1>Template for minimal metadata for a Monte Carlo file<a class="headerlink" href="#template-for-minimal-metadata-for-a-monte-carlo-file" title="Permalink to this heading">¶</a></h1>
+<p>Here is an example of minimal metadata for a simulated data file.</p>
+<p>You can add additional information to the metadata object.</p>
+<section id="metacat-version">
+<h2>Metacat version<a class="headerlink" href="#metacat-version" title="Permalink to this heading">¶</a></h2>
+<div class="highlight-javascript notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
+<span class="w"> </span><span class="s2">"checksums"</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">     </span><span class="s2">"adler32"</span><span class="o">:</span><span class="w"> </span><span class="s2">"c27f09b5"</span>
+<span class="w">     </span><span class="p">},</span>
+<span class="w"> </span><span class="s2">"created_timestamp"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691937037.698784</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"creator"</span><span class="o">:</span><span class="w"> </span><span class="s2">"dunepro"</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"fid"</span><span class="o">:</span><span class="w"> </span><span class="s2">"0eUkJLB3SQOmlA9N"</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"metadata"</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">     </span><span class="s2">"art.file_format_era"</span><span class="o">:</span><span class="w"> </span><span class="s2">"ART_2011a"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"art.file_format_version"</span><span class="o">:</span><span class="w"> </span><span class="mf">15</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"art.first_event"</span><span class="o">:</span><span class="w"> </span><span class="mf">9301</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"art.last_event"</span><span class="o">:</span><span class="w"> </span><span class="mf">9400</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"art.process_name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"Reco1"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"art.run_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fardet-vd"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.application"</span><span class="o">:</span><span class="w"> </span><span class="s2">"art.reco"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.application.family"</span><span class="o">:</span><span class="w"> </span><span class="s2">"art"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.application.name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"reco"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.application.version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"v09_75_03d00"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.data_stream"</span><span class="o">:</span><span class="w"> </span><span class="s2">"out1"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.data_tier"</span><span class="o">:</span><span class="w"> </span><span class="s2">"hit-reconstructed"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.end_time"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691937015.0</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.event_count"</span><span class="o">:</span><span class="w"> </span><span class="mf">100</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"code.file_content_status"</span><span class="o">:</span><span class="s2">"good"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.file_format"</span><span class="o">:</span><span class="w"> </span><span class="s2">"artroot"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.file_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"mc"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.first_event_number"</span><span class="o">:</span><span class="w"> </span><span class="mf">9301</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.last_event_number"</span><span class="o">:</span><span class="w"> </span><span class="mf">9400</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.run_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fardet-vd"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"core.runs"</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">         </span><span class="mf">27279</span>
+<span class="w">     </span><span class="p">],</span>
+<span class="w">     </span><span class="s2">"core.runs_subruns"</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">         </span><span class="mf">2727900001</span>
+<span class="w">     </span><span class="p">],</span>
+<span class="w">     </span><span class="s2">"core.start_time"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691936982.0</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune.campaign"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fd_mc_2023a"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune.requestid"</span><span class="o">:</span><span class="w"> </span><span class="s2">"ritm1780305"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune.workflow"</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">         </span><span class="s2">"cpuinfo"</span><span class="o">:</span><span class="w"> </span><span class="s2">"AMD EPYC 7551P 32-Core Processor"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"hostname"</span><span class="o">:</span><span class="w"> </span><span class="s2">"hd80.dice.priv"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"job_id"</span><span class="o">:</span><span class="w"> </span><span class="s2">"27279.93@justin-prod-sched01.dune.hep.ac.uk"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"jobscript_cpu_seconds"</span><span class="o">:</span><span class="w"> </span><span class="mf">37173</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"jobscript_finish"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691937022</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"jobscript_real_seconds"</span><span class="o">:</span><span class="w"> </span><span class="mf">37212</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"jobscript_start"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691899809</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"os_release"</span><span class="o">:</span><span class="w"> </span><span class="s2">"Scientific Linux release 7.9 (Nitrogen)"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"request_id"</span><span class="o">:</span><span class="w"> </span><span class="mf">1019</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"site_name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"UK_Bristol"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"stage_id"</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"user"</span><span class="o">:</span><span class="w"> </span><span class="s2">"amcnab@fnal.gov"</span>
+<span class="w">     </span><span class="p">},</span>
+<span class="w">     </span><span class="s2">"dune_mc.beam_flux_id"</span><span class="o">:</span><span class="w"> </span><span class="s2">"1"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.beam_polarity"</span><span class="o">:</span><span class="w"> </span><span class="s2">"rhc"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.detector_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fardet-vd"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.electron_lifetime"</span><span class="o">:</span><span class="w"> </span><span class="s2">"10.4"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.gen_fcl_filename"</span><span class="o">:</span><span class="w"> </span><span class="s2">"prodgenie_anu_numu2nutau_nue2numu_dunevd10kt_1x8x6_3view_30deg.fcl"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.generators"</span><span class="o">:</span><span class="w"> </span><span class="s2">"genie"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.generators_version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"3.04_00c"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.geometry_version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"dunevd10kt_3view_30deg_v3_refactored_1x8x6ref.gdml"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.liquid_flow"</span><span class="o">:</span><span class="w"> </span><span class="s2">"no"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.mixerconfig"</span><span class="o">:</span><span class="w"> </span><span class="s2">"numu2nutau_nue2numu"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.space_charge"</span><span class="o">:</span><span class="w"> </span><span class="s2">"no"</span><span class="p">,</span>
+<span class="w">     </span><span class="s2">"dune_mc.with_cosmics"</span><span class="o">:</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"retention.class"</span><span class="o">:</span><span class="w"> </span><span class="s2">"simulation"</span><span class="p">,</span>
+<span class="w">         </span><span class="s2">"retention.status"</span><span class="o">:</span><span class="w"> </span><span class="s2">"active"</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w"> </span><span class="s2">"name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"anu_numu2nutau_nue2numu_dunevd10kt_1x8x6_3view_30deg_27279_93_20230813T041011Z_gen_g4_detsim_hitreco.root"</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"namespace"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fardet-vd"</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"retired"</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"retired_by"</span><span class="o">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"retired_timestamp"</span><span class="o">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"size"</span><span class="o">:</span><span class="w"> </span><span class="mf">1495285749</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"updated_by"</span><span class="o">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w"> </span><span class="s2">"updated_timestamp"</span><span class="o">:</span><span class="w"> </span><span class="mf">1691937037.698784</span>
+<span class="w"> </span><span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="samweb-version">
+<h2>samweb version<a class="headerlink" href="#samweb-version" title="Permalink to this heading">¶</a></h2>
+<div class="highlight-javascript notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
+<span class="s2">"file_name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"anu_numu2nutau_nue2numu_dunevd10kt_1x8x6_3view_30deg_27279_93_20230813T041011Z_gen_g4_detsim_hitreco.root"</span><span class="p">,</span>
+<span class="s2">"file_id"</span><span class="o">:</span><span class="w"> </span><span class="mf">80035348</span><span class="p">,</span>
+<span class="s2">"create_date"</span><span class="o">:</span><span class="w"> </span><span class="s2">"2023-08-14T12:26:26+00:00"</span><span class="p">,</span>
+<span class="s2">"user"</span><span class="o">:</span><span class="w"> </span><span class="s2">"dunepro"</span><span class="p">,</span>
+<span class="s2">"file_size"</span><span class="o">:</span><span class="w"> </span><span class="mf">1495285749</span><span class="p">,</span>
+<span class="s2">"checksum"</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="s2">"adler32:c27f09b5"</span>
+<span class="p">],</span>
+<span class="s2">"content_status"</span><span class="o">:</span><span class="w"> </span><span class="s2">"good"</span><span class="p">,</span>
+<span class="s2">"file_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"mc"</span><span class="p">,</span>
+<span class="s2">"file_format"</span><span class="o">:</span><span class="w"> </span><span class="s2">"artroot"</span><span class="p">,</span>
+<span class="s2">"group"</span><span class="o">:</span><span class="w"> </span><span class="s2">"dune"</span><span class="p">,</span>
+<span class="s2">"data_tier"</span><span class="o">:</span><span class="w"> </span><span class="s2">"hit-reconstructed"</span><span class="p">,</span>
+<span class="s2">"application"</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="s2">"family"</span><span class="o">:</span><span class="w"> </span><span class="s2">"art"</span><span class="p">,</span>
+<span class="s2">"name"</span><span class="o">:</span><span class="w"> </span><span class="s2">"reco"</span><span class="p">,</span>
+<span class="s2">"version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"v09_75_03d00"</span>
+<span class="p">},</span>
+<span class="s2">"event_count"</span><span class="o">:</span><span class="w"> </span><span class="mf">100</span><span class="p">,</span>
+<span class="s2">"first_event"</span><span class="o">:</span><span class="w"> </span><span class="mf">9301</span><span class="p">,</span>
+<span class="s2">"last_event"</span><span class="o">:</span><span class="w"> </span><span class="mf">9400</span><span class="p">,</span>
+<span class="s2">"start_time"</span><span class="o">:</span><span class="w"> </span><span class="s2">"2023-08-13T14:29:42+00:00"</span><span class="p">,</span>
+<span class="s2">"end_time"</span><span class="o">:</span><span class="w"> </span><span class="s2">"2023-08-13T14:30:15+00:00"</span><span class="p">,</span>
+<span class="s2">"data_stream"</span><span class="o">:</span><span class="w"> </span><span class="s2">"out1"</span><span class="p">,</span>
+<span class="s2">"DUNE.campaign"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fd_mc_2023a"</span><span class="p">,</span>
+<span class="s2">"DUNE.requestid"</span><span class="o">:</span><span class="w"> </span><span class="s2">"ritm1780305"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.beam_flux_ID"</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.beam_polarity"</span><span class="o">:</span><span class="w"> </span><span class="s2">"rhc"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.detector_type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"fardet-vd"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.electron_lifetime"</span><span class="o">:</span><span class="w"> </span><span class="s2">"10.4"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.gen_fcl_filename"</span><span class="o">:</span><span class="w"> </span><span class="s2">"prodgenie_anu_numu2nutau_nue2numu_dunevd10kt_1x8x6_3view_30deg.fcl"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.generators"</span><span class="o">:</span><span class="w"> </span><span class="s2">"genie"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.generators_version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"3.04_00c"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.geometry_version"</span><span class="o">:</span><span class="w"> </span><span class="s2">"dunevd10kt_3view_30deg_v3_refactored_1x8x6ref.gdml"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.liquid_flow"</span><span class="o">:</span><span class="w"> </span><span class="s2">"no"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.mixerconfig"</span><span class="o">:</span><span class="w"> </span><span class="s2">"numu2nutau_nue2numu"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.space_charge"</span><span class="o">:</span><span class="w"> </span><span class="s2">"no"</span><span class="p">,</span>
+<span class="s2">"DUNE_MC.with_cosmics"</span><span class="o">:</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span>
+<span class="s2">"runs"</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="p">[</span>
+<span class="mf">27279</span><span class="p">,</span>
+<span class="mf">1</span><span class="p">,</span>
+<span class="s2">"fardet-vd"</span>
+<span class="p">]</span>
+<span class="p">]</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Template for minimal metadata for a Monte Carlo file</a><ul>
+<li><a class="reference internal" href="#metacat-version">Metacat version</a></li>
+<li><a class="reference internal" href="#samweb-version">samweb version</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="_sources/mctemplate.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Template for minimal metadata for a Monte Carlo file</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2023, Fermi National Accelerator Laboratory.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    </div>
+  </body>
+</html>
