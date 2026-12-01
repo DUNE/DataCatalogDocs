@@ -4,8 +4,9 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Setting up metacat &#8212; DataCatalogDocs 0.2 documentation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Setting up metacat &#8212; DataCatalogDocs 0.3 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/nature.css" />
     <link rel="stylesheet" type="text/css" href="_static/graphviz.css" />
@@ -19,7 +20,7 @@
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Metacat Query examples" href="MetacatQueryExamples.html" />
-    <link rel="prev" title="The official DUNE data catalog supported by the production team" href="OfficialDataCatalog.html" /> 
+    <link rel="prev" title="Official DUNE data datasets" href="OfficialDataCatalog.html" /> 
   </head><body>
     <div class="related" role="navigation" aria-label="related navigation">
       <h3>Navigation</h3>
@@ -31,9 +32,9 @@
           <a href="MetacatQueryExamples.html" title="Metacat Query examples"
              accesskey="N">next</a> |</li>
         <li class="right" >
-          <a href="OfficialDataCatalog.html" title="The official DUNE data catalog supported by the production team"
+          <a href="OfficialDataCatalog.html" title="Official DUNE data datasets"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.3 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Setting up metacat</a></li> 
       </ul>
     </div>  
@@ -43,9 +44,9 @@
         <div class="bodywrapper">
           <div class="body" role="main">
             
-  <div class="section" id="setting-up-metacat">
+  <section id="setting-up-metacat">
 <h1>Setting up metacat<a class="headerlink" href="#setting-up-metacat" title="Permalink to this heading">¶</a></h1>
-<div class="section" id="get-metacat-started">
+<section id="get-metacat-started">
 <h2>Get metacat started<a class="headerlink" href="#get-metacat-started" title="Permalink to this heading">¶</a></h2>
 <p>First find the documentation:</p>
 <p><a class="reference external" href="https://fermitools.github.io/metacat">https://fermitools.github.io/metacat</a></p>
@@ -54,13 +55,16 @@
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>setup<span class="w"> </span>metacat
 </pre></div>
 </div>
-<p>or (AL9)</p>
+<p>or (AL9) - where it is part of the default environment so you likely don’t need to do the following.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>spack<span class="w"> </span>load<span class="w"> </span>metacat
 </pre></div>
 </div>
-<p>but you can also do a local install using:</p>
-<p><a class="reference external" href="https://fermitools.github.io/metacat/en/latest/ui.html#installation">https://fermitools.github.io/metacat/en/latest/ui.html#installation</a></p>
-<p>Make certain you can point to the metacat server:</p>
+</section>
+<section id="local-setup-instructions">
+<h2>Local setup instructions<a class="headerlink" href="#local-setup-instructions" title="Permalink to this heading">¶</a></h2>
+<p>You can also do a local install (say, on your laptop) using the instructions at:</p>
+<p><a class="reference external" href="https://fermitools.github.io/metacat">https://fermitools.github.io/metacat</a></p>
+<p>If doing standalone make certain you can point to the metacat server:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">export</span><span class="w"> </span><span class="nv">METACAT_AUTH_SERVER_URL</span><span class="o">=</span>https://metacat.fnal.gov:8143/auth/dune
 <span class="nb">export</span><span class="w"> </span><span class="nv">METACAT_SERVER_URL</span><span class="o">=</span>https://metacat.fnal.gov:9443/dune_meta_prod/app
 </pre></div>
@@ -72,9 +76,8 @@ User:<span class="w">    </span>schellma
 Expires:<span class="w"> </span>Thu<span class="w"> </span>Oct<span class="w"> </span><span class="m">13</span><span class="w"> </span><span class="m">16</span>:27:29<span class="w"> </span><span class="m">2022</span>
 </pre></div>
 </div>
-<p>See the <a class="reference external" href="https://fermitools.github.io/metacat/en/latest/ui.html#user-authentication">metacat documentation</a> for other authentication methods such as tokens.</p>
-</div>
-</div>
+</section>
+</section>
 
 
             <div class="clearer"></div>
@@ -88,6 +91,7 @@ Expires:<span class="w"> </span>Thu<span class="w"> </span>Oct<span class="w"> <
     <ul>
 <li><a class="reference internal" href="#">Setting up metacat</a><ul>
 <li><a class="reference internal" href="#get-metacat-started">Get metacat started</a></li>
+<li><a class="reference internal" href="#local-setup-instructions">Local setup instructions</a></li>
 </ul>
 </li>
 </ul>
@@ -96,7 +100,7 @@ Expires:<span class="w"> </span>Thu<span class="w"> </span>Oct<span class="w"> <
   <div>
     <h4>Previous topic</h4>
     <p class="topless"><a href="OfficialDataCatalog.html"
-                          title="previous chapter">The official DUNE data catalog supported by the production team</a></p>
+                          title="previous chapter">Official DUNE data datasets</a></p>
   </div>
   <div>
     <h4>Next topic</h4>
@@ -134,9 +138,9 @@ Expires:<span class="w"> </span>Thu<span class="w"> </span>Oct<span class="w"> <
           <a href="MetacatQueryExamples.html" title="Metacat Query examples"
              >next</a> |</li>
         <li class="right" >
-          <a href="OfficialDataCatalog.html" title="The official DUNE data catalog supported by the production team"
+          <a href="OfficialDataCatalog.html" title="Official DUNE data datasets"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.3 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Setting up metacat</a></li> 
       </ul>
     </div>

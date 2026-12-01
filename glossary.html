@@ -4,8 +4,9 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Glossary &#8212; DataCatalogDocs 0.2 documentation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+    <title>Glossary of Metadata Keys &#8212; DataCatalogDocs 0.3 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/nature.css" />
     <link rel="stylesheet" type="text/css" href="_static/graphviz.css" />
@@ -18,8 +19,8 @@
     <link rel="canonical" href="https://dune.github.io/DataCatalogDocs/glossary.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Template for minimal metadata for a raw data file" href="template_input.html" />
-    <link rel="prev" title="Metacat Query examples" href="MetacatQueryExamples.html" /> 
+    <link rel="next" title="Official DUNE data datasets" href="OfficialDataCatalog.html" />
+    <link rel="prev" title="DUNE Data Catalog Documentation" href="index.html" /> 
   </head><body>
     <div class="related" role="navigation" aria-label="related navigation">
       <h3>Navigation</h3>
@@ -28,13 +29,13 @@
           <a href="genindex.html" title="General Index"
              accesskey="I">index</a></li>
         <li class="right" >
-          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
+          <a href="OfficialDataCatalog.html" title="Official DUNE data datasets"
              accesskey="N">next</a> |</li>
         <li class="right" >
-          <a href="MetacatQueryExamples.html" title="Metacat Query examples"
+          <a href="index.html" title="DUNE Data Catalog Documentation"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
-        <li class="nav-item nav-item-this"><a href="">Glossary</a></li> 
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Glossary of Metadata Keys</a></li> 
       </ul>
     </div>  
 
@@ -43,191 +44,197 @@
         <div class="bodywrapper">
           <div class="body" role="main">
             
-  <div class="section" id="glossary">
-<span id="id1"></span><h1>Glossary<a class="headerlink" href="#glossary" title="Permalink to this heading">¶</a></h1>
-<p>Incomplete list of keys used</p>
+  <section id="glossary-of-metadata-keys">
+<span id="glossary"></span><h1>Glossary of Metadata Keys<a class="headerlink" href="#glossary-of-metadata-keys" title="Permalink to this heading">¶</a></h1>
+<p>List of commonly used metadata keys in the DUNE Data Catalog</p>
+<p>For a complete list see the <a class="reference external" href="https://github.com/DUNE/MetaCatch/blob/main/README.md">MetaCatch</a> documentation.
+In particular the <a class="reference external" href="https://github.com/DUNE/MetaCatch/blob/main/src/metacatch/config/specification.yaml">list of valid keys</a> and suggested values.</p>
+<p>You can find a config file which lists valid values for required keys [here](<a class="reference external" href="https://github.com/DUNE/merge-utils/blob/main/config/defaults/metadata.yaml">https://github.com/DUNE/merge-utils/blob/main/config/defaults/metadata.yaml</a>):</p>
 <p><strong>Keys must be lower case</strong>  values can be either.</p>
-<div class="section" id="minimal-terms-for-raw-and-processed-data">
+<p>Keys have the form <cite>&lt;category&gt;.&lt;subcategory&gt;.&lt;parameter&gt;</cite></p>
+<p><cite>core</cite>, <cite>dune</cite> and <cite>dune_mc</cite> are special categories that contains many required terms.</p>
+<p><strong>Do not make your own categories!!!!</strong></p>
+<section id="minimal-terms-for-raw-and-processed-data">
 <h2>Minimal terms for raw and processed data<a class="headerlink" href="#minimal-terms-for-raw-and-processed-data" title="Permalink to this heading">¶</a></h2>
 <p><cite>[]</cite> denotes fields automatically filled in by the system</p>
 <dl class="field-list simple">
-<dt class="field-odd">name</dt>
+<dt class="field-odd">name<span class="colon">:</span></dt>
 <dd class="field-odd"><p>File name</p>
 </dd>
-<dt class="field-even">namespace</dt>
+<dt class="field-even">namespace<span class="colon">:</span></dt>
 <dd class="field-even"><p>Metacat namespace for file</p>
 </dd>
-<dt class="field-odd">checksums</dt>
+<dt class="field-odd">checksums<span class="colon">:</span></dt>
 <dd class="field-odd"><p>dictionary of checksums - adler32 is the default</p>
 </dd>
-<dt class="field-even"><cite>[created_timestamp]</cite></dt>
+<dt class="field-even"><cite>[created_timestamp]</cite><span class="colon">:</span></dt>
 <dd class="field-even"><p>Unix timestamp for when file was cataloged</p>
 </dd>
-<dt class="field-odd">creator</dt>
+<dt class="field-odd">creator<span class="colon">:</span></dt>
 <dd class="field-odd"><p>account that created the file</p>
 </dd>
-<dt class="field-even">size</dt>
+<dt class="field-even">size<span class="colon">:</span></dt>
 <dd class="field-even"><p>size in bytes</p>
 </dd>
-<dt class="field-odd"><cite>[fid]</cite></dt>
+<dt class="field-odd"><cite>[fid]</cite><span class="colon">:</span></dt>
 <dd class="field-odd"><p>hash-name for the file - equivalent to namespace:name</p>
 </dd>
-<dt class="field-even"><cite>[retired]</cite></dt>
+<dt class="field-even"><cite>[retired]</cite><span class="colon">:</span></dt>
 <dd class="field-even"><p>has this file been retired?</p>
 </dd>
-<dt class="field-odd"><cite>[retired_by]</cite></dt>
+<dt class="field-odd"><cite>[retired_by]</cite><span class="colon">:</span></dt>
 <dd class="field-odd"><p>who did it?</p>
 </dd>
-<dt class="field-even"><cite>[retired_timestamp]</cite></dt>
+<dt class="field-even"><cite>[retired_timestamp]</cite><span class="colon">:</span></dt>
 <dd class="field-even"><p>when was it retired</p>
 </dd>
-<dt class="field-odd"><cite>[updated_by]</cite></dt>
+<dt class="field-odd"><cite>[updated_by]</cite><span class="colon">:</span></dt>
 <dd class="field-odd"><p>who has updated this catalog entry?</p>
 </dd>
-<dt class="field-even"><cite>[updated_timestamp]</cite></dt>
+<dt class="field-even"><cite>[updated_timestamp]</cite><span class="colon">:</span></dt>
 <dd class="field-even"><p>when did they do it?</p>
 </dd>
-<dt class="field-odd">parents</dt>
+<dt class="field-odd">parents<span class="colon">:</span></dt>
 <dd class="field-odd"><p>[The files that this file was produced from, you need to declare parents when declaring child files]</p>
 </dd>
-<dt class="field-even"><cite>[children]</cite></dt>
+<dt class="field-even"><cite>[children]</cite><span class="colon">:</span></dt>
 <dd class="field-even"><p>[list of files that are derived from this file - autogenerated when you declare the child as having parents]</p>
 </dd>
-<dt class="field-odd">metadata</dt>
+<dt class="field-odd">metadata<span class="colon">:</span></dt>
 <dd class="field-odd"><p>description of file contents with this content</p>
 </dd>
 </dl>
-<div class="section" id="generally-required">
+<section id="generally-required">
 <h3>generally required<a class="headerlink" href="#generally-required" title="Permalink to this heading">¶</a></h3>
 <dl class="field-list simple">
-<dt class="field-odd">core.data_stream</dt>
+<dt class="field-odd">core.data_stream<span class="colon">:</span></dt>
 <dd class="field-odd"><p>type of data taking (commissioning, calibration, test, physics, cosmics)</p>
 </dd>
-<dt class="field-even">core.data_tier</dt>
+<dt class="field-even">core.data_tier<span class="colon">:</span></dt>
 <dd class="field-even"><p>type of data, generally indicates steps in a processing sequence (raw, g4, )</p>
 </dd>
-<dt class="field-odd">core.event_count</dt>
+<dt class="field-odd">core.event_count<span class="colon">:</span></dt>
 <dd class="field-odd"><p>number of events in the file</p>
 </dd>
-<dt class="field-even">core.file_content_status</dt>
+<dt class="field-even">core.file_content_status<span class="colon">:</span></dt>
 <dd class="field-even"><p>status of the file - default is “good”</p>
 </dd>
-<dt class="field-odd">core.file_format</dt>
+<dt class="field-odd">core.file_format<span class="colon">:</span></dt>
 <dd class="field-odd"><p>format of the data (hdf5, root)</p>
 </dd>
-<dt class="field-even">core.file_type</dt>
+<dt class="field-even">core.file_type<span class="colon">:</span></dt>
 <dd class="field-even"><p>flag to tell mc from data, (detector or mc)</p>
 </dd>
-<dt class="field-odd">core.run_type</dt>
-<dd class="field-odd"><p>which detector took the data “protodune-sp, hd-fardet …”</p>
+<dt class="field-odd">core.run_type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>which detector took the data “protodune-sp, fardet-hd …”</p>
 </dd>
-<dt class="field-even">core.runs</dt>
+<dt class="field-even">core.runs<span class="colon">:</span></dt>
 <dd class="field-even"><p>[list of runs]</p>
 </dd>
-<dt class="field-odd">core.runs_subruns</dt>
+<dt class="field-odd">core.runs_subruns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>[list of subruns in run*100000+subrun format]</p>
 </dd>
-<dt class="field-even">retention.status</dt>
+<dt class="field-even">retention.status<span class="colon">:</span></dt>
 <dd class="field-even"><p>should be “active” flag to tell if the file is being used and should be retained</p>
 </dd>
-<dt class="field-odd">retention.class</dt>
+<dt class="field-odd">retention.class<span class="colon">:</span></dt>
 <dd class="field-odd"><p>flag used to determine retention status (physics, test,  …)</p>
 </dd>
 </dl>
-</div>
-<div class="section" id="optional-but-useful">
+</section>
+<section id="optional-but-useful">
 <h3>optional but useful<a class="headerlink" href="#optional-but-useful" title="Permalink to this heading">¶</a></h3>
 <dl class="field-list simple">
-<dt class="field-odd"><em>core.start_time</em></dt>
+<dt class="field-odd"><em>core.start_time</em><span class="colon">:</span></dt>
 <dd class="field-odd"><p>unix UTC time at which the process that created the file started</p>
 </dd>
-<dt class="field-even"><em>core.end_time</em></dt>
+<dt class="field-even"><em>core.end_time</em><span class="colon">:</span></dt>
 <dd class="field-even"><p>unix UTC time at which the process that created the file ended -</p>
 </dd>
-<dt class="field-odd"><em>core.events</em></dt>
+<dt class="field-odd"><em>core.events</em><span class="colon">:</span></dt>
 <dd class="field-odd"><p>[list of events in the file], not useful for multiple runs</p>
 </dd>
-<dt class="field-even"><em>core.first_event_number</em></dt>
+<dt class="field-even"><em>core.first_event_number</em><span class="colon">:</span></dt>
 <dd class="field-even"><p>first event number</p>
 </dd>
-<dt class="field-odd"><em>core.last_event_number</em></dt>
+<dt class="field-odd"><em>core.last_event_number</em><span class="colon">:</span></dt>
 <dd class="field-odd"><p>last event number</p>
 </dd>
 </dl>
-</div>
-</div>
-<div class="section" id="additional-terms-used-for-reconstruction-and-simulation">
+</section>
+</section>
+<section id="additional-terms-used-for-reconstruction-and-simulation">
 <h2>Additional terms used for reconstruction and simulation<a class="headerlink" href="#additional-terms-used-for-reconstruction-and-simulation" title="Permalink to this heading">¶</a></h2>
 <dl class="field-list simple">
-<dt class="field-odd">dune.campaign</dt>
+<dt class="field-odd">dune.campaign<span class="colon">:</span></dt>
 <dd class="field-odd"><p>A big scale activity used for production - examples are PDSPProd4a and fd_mc_2023a_reco2</p>
 </dd>
-<dt class="field-even">dune.requestid</dt>
+<dt class="field-even">dune.requestid<span class="colon">:</span></dt>
 <dd class="field-even"><p>The formal request id for the campaign in the system</p>
 </dd>
-<dt class="field-odd">dune.config_file</dt>
+<dt class="field-odd">dune.config_file<span class="colon">:</span></dt>
 <dd class="field-odd"><p>The top level configuration used to produce this file</p>
 </dd>
-<dt class="field-even">dune.workflow</dt>
+<dt class="field-even">dune.workflow<span class="colon">:</span></dt>
 <dd class="field-even"><p>a description of the workflow that produced this file - produced by the JustIn system</p>
 </dd>
-<dt class="field-odd">dune.output_status</dt>
+<dt class="field-odd">dune.output_status<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the value should be “confirmed” - this tells you that the output exists</p>
 </dd>
-<dt class="field-even">core.application.family</dt>
+<dt class="field-even">core.application.family<span class="colon">:</span></dt>
 <dd class="field-even"><p>broad description of the application (art/edepsim)</p>
 </dd>
-<dt class="field-odd">core.application.name</dt>
+<dt class="field-odd">core.application.name<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the specific application, reco1/reco2/detsim…</p>
 </dd>
-<dt class="field-even">core.application.version</dt>
+<dt class="field-even">core.application.version<span class="colon">:</span></dt>
 <dd class="field-even"><p>the DUNESW version</p>
 </dd>
-<dt class="field-odd">origin.applications.config_files</dt>
+<dt class="field-odd">origin.applications.config_files<span class="colon">:</span></dt>
 <dd class="field-odd"><p>dictionary describing the fcl files for a processing chain.</p>
 </dd>
 </dl>
-</div>
-<div class="section" id="minimal-monte-carlo-terms">
+</section>
+<section id="minimal-monte-carlo-terms">
 <h2>Minimal Monte Carlo terms<a class="headerlink" href="#minimal-monte-carlo-terms" title="Permalink to this heading">¶</a></h2>
 <dl class="field-list simple">
-<dt class="field-odd">core.group</dt>
+<dt class="field-odd">core.group<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Should be <cite>dune</cite> or a physics group</p>
 </dd>
-<dt class="field-even">dune_mc.gen_fcl_filename</dt>
+<dt class="field-even">dune_mc.gen_fcl_filename<span class="colon">:</span></dt>
 <dd class="field-even"><p>tells you the generator fcl file so you know what kind of mc it is.</p>
 </dd>
-<dt class="field-odd">dune_mc.geometry_version</dt>
+<dt class="field-odd">dune_mc.geometry_version<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the geometry version used</p>
 </dd>
-<dt class="field-even">dune_mc.generators</dt>
+<dt class="field-even">dune_mc.generators<span class="colon">:</span></dt>
 <dd class="field-even"><p></p></dd>
 </dl>
-</div>
-<div class="section" id="mc-terms-specific-to-particular-detectors">
+</section>
+<section id="mc-terms-specific-to-particular-detectors">
 <h2>MC terms specific to particular detectors<a class="headerlink" href="#mc-terms-specific-to-particular-detectors" title="Permalink to this heading">¶</a></h2>
 <dl class="field-list simple">
-<dt class="field-odd">dune_mc.liquid_flow</dt>
+<dt class="field-odd">dune_mc.liquid_flow<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
-<dt class="field-even">dune_mc.electron_lifetime</dt>
+<dt class="field-even">dune_mc.electron_lifetime<span class="colon">:</span></dt>
 <dd class="field-even"><p>PD/FD - electron lifetime</p>
 </dd>
-<dt class="field-odd">dune_mc.space_charge</dt>
+<dt class="field-odd">dune_mc.space_charge<span class="colon">:</span></dt>
 <dd class="field-odd"><p>PD/FD - space charge</p>
 </dd>
-<dt class="field-even">dune_mc.with_cosmics</dt>
+<dt class="field-even">dune_mc.with_cosmics<span class="colon">:</span></dt>
 <dd class="field-even"><p>PD/FD - cosmics as well as beam</p>
 </dd>
-<dt class="field-odd">Beam.momentum</dt>
+<dt class="field-odd">Beam.momentum<span class="colon">:</span></dt>
 <dd class="field-odd"><p>PD/FD - beam momentum in GeV/c</p>
 </dd>
-<dt class="field-even">Beam.polarity</dt>
+<dt class="field-even">Beam.polarity<span class="colon">:</span></dt>
 <dd class="field-even"><p>PD/FD - polarity of beam</p>
 </dd>
 </dl>
 <p>there may be others in future.</p>
-</div>
-</div>
+</section>
+</section>
 
 
             <div class="clearer"></div>
@@ -239,7 +246,7 @@
   <div>
     <h3><a href="index.html">Table of Contents</a></h3>
     <ul>
-<li><a class="reference internal" href="#">Glossary</a><ul>
+<li><a class="reference internal" href="#">Glossary of Metadata Keys</a><ul>
 <li><a class="reference internal" href="#minimal-terms-for-raw-and-processed-data">Minimal terms for raw and processed data</a><ul>
 <li><a class="reference internal" href="#generally-required">generally required</a></li>
 <li><a class="reference internal" href="#optional-but-useful">optional but useful</a></li>
@@ -255,13 +262,13 @@
   </div>
   <div>
     <h4>Previous topic</h4>
-    <p class="topless"><a href="MetacatQueryExamples.html"
-                          title="previous chapter">Metacat Query examples</a></p>
+    <p class="topless"><a href="index.html"
+                          title="previous chapter">DUNE Data Catalog Documentation</a></p>
   </div>
   <div>
     <h4>Next topic</h4>
-    <p class="topless"><a href="template_input.html"
-                          title="next chapter">Template for minimal metadata for a raw data file</a></p>
+    <p class="topless"><a href="OfficialDataCatalog.html"
+                          title="next chapter">Official DUNE data datasets</a></p>
   </div>
   <div role="note" aria-label="source link">
     <h3>This Page</h3>
@@ -291,13 +298,13 @@
           <a href="genindex.html" title="General Index"
              >index</a></li>
         <li class="right" >
-          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
+          <a href="OfficialDataCatalog.html" title="Official DUNE data datasets"
              >next</a> |</li>
         <li class="right" >
-          <a href="MetacatQueryExamples.html" title="Metacat Query examples"
+          <a href="index.html" title="DUNE Data Catalog Documentation"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
-        <li class="nav-item nav-item-this"><a href="">Glossary</a></li> 
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Glossary of Metadata Keys</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
