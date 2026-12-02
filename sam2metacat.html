@@ -1,39 +1,36 @@
-
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" data-content_root="./">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sam to Metacat Conversion guide &#8212; DataCatalogDocs 0.2 documentation</title>
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/nature.css" />
-    <link rel="stylesheet" type="text/css" href="_static/graphviz.css" />
-    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/sphinx_highlight.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Sam to Metacat Conversion guide &#8212; DataCatalogDocs 0.4 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/nature.css?v=279e0f84" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <script src="_static/documentation_options.js?v=7f00635f"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <link rel="canonical" href="https://dune.github.io/DataCatalogDocs/sam2metacat.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Metadata categories and samweb-&gt;metacat conversion" href="metadatameaning.html" />
+    <link rel="next" title="Older sam documentation" href="OlderSam.html" />
     <link rel="prev" title="Acknowledgements" href="Ack.html" /> 
   </head><body>
-    <div class="related" role="navigation" aria-label="related navigation">
+    <div class="related" role="navigation" aria-label="Related">
       <h3>Navigation</h3>
       <ul>
         <li class="right" style="margin-right: 10px">
           <a href="genindex.html" title="General Index"
              accesskey="I">index</a></li>
         <li class="right" >
-          <a href="metadatameaning.html" title="Metadata categories and samweb-&gt;metacat conversion"
+          <a href="OlderSam.html" title="Older sam documentation"
              accesskey="N">next</a> |</li>
         <li class="right" >
           <a href="Ack.html" title="Acknowledgements"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Sam to Metacat Conversion guide</a></li> 
       </ul>
     </div>  
@@ -43,23 +40,23 @@
         <div class="bodywrapper">
           <div class="body" role="main">
             
-  <div class="section" id="sam-to-metacat-conversion-guide">
-<h1>Sam to Metacat Conversion guide<a class="headerlink" href="#sam-to-metacat-conversion-guide" title="Permalink to this heading">¶</a></h1>
+  <section id="sam-to-metacat-conversion-guide">
+<h1>Sam to Metacat Conversion guide<a class="headerlink" href="#sam-to-metacat-conversion-guide" title="Link to this heading">¶</a></h1>
 <blockquote>
 <div><p>This document includes examples of <cite>sam</cite> queries gathered from DUNE Dataset definitions and their <cite>metacat</cite> translations</p>
 </div></blockquote>
-<div class="section" id="get-metacat-started">
-<h2>Get metacat started<a class="headerlink" href="#get-metacat-started" title="Permalink to this heading">¶</a></h2>
+<section id="get-metacat-started">
+<h2>Get metacat started<a class="headerlink" href="#get-metacat-started" title="Link to this heading">¶</a></h2>
 <p>First find the documentation:</p>
 <p><a class="reference external" href="https://fermitools.github.io/metacat">https://fermitools.github.io/metacat</a></p>
-<p>metacat is a <cite>ups</cite> product so you can get it by</p>
+<p>metacat is a <cite>ups</cite> product so on SL7 you can get it by</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">source</span><span class="w"> </span>/cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 setup<span class="w"> </span>python<span class="w"> </span>v3_9_2<span class="w">  </span><span class="c1"># this avoids system python which may be very old</span>
 setup<span class="w"> </span>metacat
 </pre></div>
 </div>
-<p>but you can also do a local install using:</p>
-<p><a class="reference external" href="https://fermitools.github.io/metacat/en/latest/ui.html#installation">https://fermitools.github.io/metacat/en/latest/ui.html#installation</a></p>
+<p>but you can also do a local install using the instructions at:</p>
+<p><a class="reference external" href="https://fermitools.github.io/metacat/">https://fermitools.github.io/metacat/</a></p>
 <p>Make certain you can point to the metacat server:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">export</span><span class="w"> </span><span class="nv">METACAT_AUTH_SERVER_URL</span><span class="o">=</span>https://metacat.fnal.gov:8143/auth/dune
 <span class="nb">export</span><span class="w"> </span><span class="nv">METACAT_SERVER_URL</span><span class="o">=</span>https://metacat.fnal.gov:9443/dune_meta_prod/app
@@ -97,9 +94,9 @@ metacat<span class="w"> </span>auth<span class="w"> </span>login<span class="w">
 </pre></div>
 </div>
 </div>
-</div>
-<div class="section" id="example-get-the-raw-data-from-given-protodune-sp-detector-runs">
-<h2>Example: Get the raw data from given protodune-sp detector runs<a class="headerlink" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs" title="Permalink to this heading">¶</a></h2>
+</section>
+<section id="example-get-the-raw-data-from-given-protodune-sp-detector-runs">
+<h2>Example: Get the raw data from given protodune-sp detector runs<a class="headerlink" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs" title="Link to this heading">¶</a></h2>
 <ul>
 <li><p>samweb</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>samweb<span class="w"> </span>list-files<span class="w"> </span><span class="s2">&quot;file_type detector and run_type &#39;protodune-sp&#39;\</span>
@@ -128,9 +125,9 @@ metacat<span class="w"> </span>auth<span class="w"> </span>login<span class="w">
 </ul>
 </li>
 </ul>
-</div>
-<div class="section" id="example-save-a-dataset-or-definition-query">
-<h2>Example: Save a dataset or definition query<a class="headerlink" href="#example-save-a-dataset-or-definition-query" title="Permalink to this heading">¶</a></h2>
+</section>
+<section id="example-save-a-dataset-or-definition-query">
+<h2>Example: Save a dataset or definition query<a class="headerlink" href="#example-save-a-dataset-or-definition-query" title="Link to this heading">¶</a></h2>
 <p>If you are interested in everything physics from <cite>protodune-sp</cite>, you might want to save a generic dataset or query which you can then reuse in further filtered queries.  Then as you narrow thing down you can build additional datasets.</p>
 <ul>
 <li><p><em>samweb</em></p>
@@ -193,9 +190,9 @@ parents<span class="w">                  </span>:
 </div>
 </li>
 </ul>
-</div>
-<div class="section" id="find-only-the-files-not-processed-with-a-version-of-code">
-<h2>Find only the files not processed with a version of code<a class="headerlink" href="#find-only-the-files-not-processed-with-a-version-of-code" title="Permalink to this heading">¶</a></h2>
+</section>
+<section id="find-only-the-files-not-processed-with-a-version-of-code">
+<h2>Find only the files not processed with a version of code<a class="headerlink" href="#find-only-the-files-not-processed-with-a-version-of-code" title="Link to this heading">¶</a></h2>
 <ul>
 <li><p>samweb</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>samweb<span class="w"> </span>list-files<span class="w"> </span><span class="s2">&quot;defname:schellma-protodune-sp-physics-generic \</span>
@@ -220,15 +217,15 @@ Event<span class="w"> </span>count:<span class="w">        </span><span class="m
 </div>
 </li>
 </ul>
-</div>
-</div>
+</section>
+</section>
 
 
             <div class="clearer"></div>
           </div>
         </div>
       </div>
-      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
         <div class="sphinxsidebarwrapper">
   <div>
     <h3><a href="index.html">Table of Contents</a></h3>
@@ -250,8 +247,8 @@ Event<span class="w"> </span>count:<span class="w">        </span><span class="m
   </div>
   <div>
     <h4>Next topic</h4>
-    <p class="topless"><a href="metadatameaning.html"
-                          title="next chapter">Metadata categories and samweb-&gt;metacat conversion</a></p>
+    <p class="topless"><a href="OlderSam.html"
+                          title="next chapter">Older sam documentation</a></p>
   </div>
   <div role="note" aria-label="source link">
     <h3>This Page</h3>
@@ -260,7 +257,7 @@ Event<span class="w"> </span>count:<span class="w">        </span><span class="m
             rel="nofollow">Show Source</a></li>
     </ul>
    </div>
-<div id="searchbox" style="display: none" role="search">
+<search id="searchbox" style="display: none" role="search">
   <h3 id="searchlabel">Quick search</h3>
     <div class="searchformwrapper">
     <form class="search" action="search.html" method="get">
@@ -268,31 +265,31 @@ Event<span class="w"> </span>count:<span class="w">        </span><span class="m
       <input type="submit" value="Go" />
     </form>
     </div>
-</div>
+</search>
 <script>document.getElementById('searchbox').style.display = "block"</script>
         </div>
       </div>
       <div class="clearer"></div>
     </div>
-    <div class="related" role="navigation" aria-label="related navigation">
+    <div class="related" role="navigation" aria-label="Related">
       <h3>Navigation</h3>
       <ul>
         <li class="right" style="margin-right: 10px">
           <a href="genindex.html" title="General Index"
              >index</a></li>
         <li class="right" >
-          <a href="metadatameaning.html" title="Metadata categories and samweb-&gt;metacat conversion"
+          <a href="OlderSam.html" title="Older sam documentation"
              >next</a> |</li>
         <li class="right" >
           <a href="Ack.html" title="Acknowledgements"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Sam to Metacat Conversion guide</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-        &#169; Copyright 2023, Fermi National Accelerator Laboratory.
-      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    &#169; Copyright 2023, Fermi National Accelerator Laboratory.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
     </div>
   </body>
 </html>

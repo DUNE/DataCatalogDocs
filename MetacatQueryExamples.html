@@ -1,39 +1,36 @@
-
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" data-content_root="./">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Metacat Query examples &#8212; DataCatalogDocs 0.2 documentation</title>
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/nature.css" />
-    <link rel="stylesheet" type="text/css" href="_static/graphviz.css" />
-    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/sphinx_highlight.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Metacat Query examples &#8212; DataCatalogDocs 0.4 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/nature.css?v=279e0f84" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <script src="_static/documentation_options.js?v=7f00635f"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <link rel="canonical" href="https://dune.github.io/DataCatalogDocs/MetacatQueryExamples.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Glossary" href="glossary.html" />
+    <link rel="next" title="Template for minimal metadata for a raw data file" href="template_input.html" />
     <link rel="prev" title="Setting up metacat" href="setup.html" /> 
   </head><body>
-    <div class="related" role="navigation" aria-label="related navigation">
+    <div class="related" role="navigation" aria-label="Related">
       <h3>Navigation</h3>
       <ul>
         <li class="right" style="margin-right: 10px">
           <a href="genindex.html" title="General Index"
              accesskey="I">index</a></li>
         <li class="right" >
-          <a href="glossary.html" title="Glossary"
+          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
              accesskey="N">next</a> |</li>
         <li class="right" >
           <a href="setup.html" title="Setting up metacat"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Metacat Query examples</a></li> 
       </ul>
     </div>  
@@ -43,13 +40,13 @@
         <div class="bodywrapper">
           <div class="body" role="main">
             
-  <div class="section" id="metacat-query-examples">
-<h1>Metacat Query examples<a class="headerlink" href="#metacat-query-examples" title="Permalink to this heading">¶</a></h1>
+  <section id="metacat-query-examples">
+<h1>Metacat Query examples<a class="headerlink" href="#metacat-query-examples" title="Link to this heading">¶</a></h1>
 <blockquote>
 <div><p>This document includes examples of <cite>metacat</cite> queries</p>
 </div></blockquote>
-<div class="section" id="example-get-the-raw-data-from-given-protodune-sp-detector-runs">
-<h2>Example: Get the raw data from given protodune-sp detector runs<a class="headerlink" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs" title="Permalink to this heading">¶</a></h2>
+<section id="example-get-the-raw-data-from-given-protodune-sp-detector-runs">
+<h2>Example: Get the raw data from given protodune-sp detector runs<a class="headerlink" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs" title="Link to this heading">¶</a></h2>
 <ul>
 <li><p>metacat</p>
 <blockquote>
@@ -71,9 +68,9 @@
 </ul>
 </li>
 </ul>
-</div>
-<div class="section" id="example-save-a-dataset-or-definition-query">
-<h2>Example: Save a dataset or definition query<a class="headerlink" href="#example-save-a-dataset-or-definition-query" title="Permalink to this heading">¶</a></h2>
+</section>
+<section id="example-save-a-dataset-or-definition-query">
+<h2>Example: Save a dataset or definition query<a class="headerlink" href="#example-save-a-dataset-or-definition-query" title="Link to this heading">¶</a></h2>
 <p>If you are interested in everything physics from <cite>protodune-sp</cite>, you might want to save a generic dataset or query which you can then reuse in further filtered queries.  Then as you narrow thing down you can build additional datasets.</p>
 <ul>
 <li><p>metacat</p>
@@ -121,9 +118,9 @@ parents<span class="w">                  </span>:
 </div>
 </li>
 </ul>
-</div>
-<div class="section" id="find-only-the-files-not-processed-with-a-version-of-code">
-<h2>Find only the files not processed with a version of code<a class="headerlink" href="#find-only-the-files-not-processed-with-a-version-of-code" title="Permalink to this heading">¶</a></h2>
+</section>
+<section id="find-only-the-files-not-processed-with-a-version-of-code">
+<h2>Find only the files not processed with a version of code<a class="headerlink" href="#find-only-the-files-not-processed-with-a-version-of-code" title="Link to this heading">¶</a></h2>
 <ul>
 <li><p>metacat</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>query<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;files from schellma:protodune-sp-physics-generic \</span>
@@ -136,15 +133,15 @@ parents<span class="w">                  </span>:
 </div>
 </li>
 </ul>
-</div>
-</div>
+</section>
+</section>
 
 
             <div class="clearer"></div>
           </div>
         </div>
       </div>
-      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
         <div class="sphinxsidebarwrapper">
   <div>
     <h3><a href="index.html">Table of Contents</a></h3>
@@ -165,8 +162,8 @@ parents<span class="w">                  </span>:
   </div>
   <div>
     <h4>Next topic</h4>
-    <p class="topless"><a href="glossary.html"
-                          title="next chapter">Glossary</a></p>
+    <p class="topless"><a href="template_input.html"
+                          title="next chapter">Template for minimal metadata for a raw data file</a></p>
   </div>
   <div role="note" aria-label="source link">
     <h3>This Page</h3>
@@ -175,7 +172,7 @@ parents<span class="w">                  </span>:
             rel="nofollow">Show Source</a></li>
     </ul>
    </div>
-<div id="searchbox" style="display: none" role="search">
+<search id="searchbox" style="display: none" role="search">
   <h3 id="searchlabel">Quick search</h3>
     <div class="searchformwrapper">
     <form class="search" action="search.html" method="get">
@@ -183,31 +180,31 @@ parents<span class="w">                  </span>:
       <input type="submit" value="Go" />
     </form>
     </div>
-</div>
+</search>
 <script>document.getElementById('searchbox').style.display = "block"</script>
         </div>
       </div>
       <div class="clearer"></div>
     </div>
-    <div class="related" role="navigation" aria-label="related navigation">
+    <div class="related" role="navigation" aria-label="Related">
       <h3>Navigation</h3>
       <ul>
         <li class="right" style="margin-right: 10px">
           <a href="genindex.html" title="General Index"
              >index</a></li>
         <li class="right" >
-          <a href="glossary.html" title="Glossary"
+          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
              >next</a> |</li>
         <li class="right" >
           <a href="setup.html" title="Setting up metacat"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.2 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Metacat Query examples</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-        &#169; Copyright 2023, Fermi National Accelerator Laboratory.
-      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
+    &#169; Copyright 2023, Fermi National Accelerator Laboratory.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
     </div>
   </body>
 </html>

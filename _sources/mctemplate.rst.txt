@@ -1,7 +1,7 @@
 Template for minimal metadata for a Monte Carlo file
 ----------------------------------------------------
 
-Here is an example of minimal metadata for a raw data file.
+Here is an example of minimal metadata for a simulated data file.
 
 You can add additional information to the metadata object.
 

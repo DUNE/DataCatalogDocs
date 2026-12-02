@@ -8,7 +8,7 @@ Get metacat started
 
 First find the documentation:
 
-https://metacat.readthedocs.io/en/latest/index.html
+https://fermitools.github.io/metacat
 
 metacat is a `ups` (SL7) and `spack` (AL9) product so you can get it by
 
@@ -18,17 +18,21 @@ metacat is a `ups` (SL7) and `spack` (AL9) product so you can get it by
     
   setup metacat
 
-or (AL9)
+or (AL9) - where it is part of the default environment so you likely don't need to do the following. 
 
 .. code-block:: bash
 
-  spack load metacat
+  spack load metacat 
   
-but you can also do a local install using:
 
-https://metacat.readthedocs.io/en/latest/ui.html#installation
+Local setup instructions
+------------------------
 
-Make certain you can point to the metacat server:
+You can also do a local install (say, on your laptop) using the instructions at:
+
+https://fermitools.github.io/metacat
+
+If doing standalone make certain you can point to the metacat server:
 
 .. code-block:: bash
 
@@ -45,6 +49,5 @@ Then authenticate to metacat using your FNAL username and services password:
   User:    schellma
   Expires: Thu Oct 13 16:27:29 2022
 
-See the `metacat documentation <https://metacat.readthedocs.io/en/latest/ui.html#user-authentication>`_ for other authentication methods such as tokens.
 
 
