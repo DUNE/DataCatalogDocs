@@ -1,0 +1,57 @@
+{
+    "checksums": {
+        "adler32": "2766ca40"
+    },
+    "created_timestamp": 1785839610.539181,
+    "creator": "dunepro",
+    "fid": "jw0KQDrFQ1OakQH7",
+    "metadata": {
+        "core.data_stream": "physics",
+        "core.data_tier": "raw",
+        "core.end_time": 1785839447.0,
+        "core.event_count": 17,
+        "core.events": [
+            37117,
+            37123,
+            37129,
+            37135,
+            37141,
+            37147,
+            37153,
+            37159,
+            37165,
+            37171,
+            37177,
+            37183,
+            37189,
+            37195,
+            37201,
+            37207,
+            37213
+        ],
+        "core.file_content_status": "good",
+        "core.file_format": "hdf5",
+        "core.file_type": "detector",
+        "core.first_event_number": 37117,
+        "core.last_event_number": 37213,
+        "core.run_type": "vd-protodune",
+        "core.runs": [
+            45023
+        ],
+        "core.runs_subruns": [
+            4502300001
+        ],
+        "core.start_time": 1785839424.0,
+        "dune.daq_test": false,
+        "retention.class": "physics",
+        "retention.status": "active"
+    },
+    "name": "np02vd_raw_run045023_0363_df-s02-d1_dw_0_20260804T103024.hdf5",
+    "namespace": "vd-protodune",
+    "retired": false,
+    "retired_by": null,
+    "retired_timestamp": null,
+    "size": 4067841380,
+    "updated_by": null,
+    "updated_timestamp": 1785839610.539153
+}
