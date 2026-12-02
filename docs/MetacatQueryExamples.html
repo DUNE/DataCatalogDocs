@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Metacat Query examples &#8212; DataCatalogDocs 0.4 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/nature.css?v=279e0f84" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <script src="_static/documentation_options.js?v=7f00635f"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <link rel="canonical" href="https://dune.github.io/DataCatalogDocs/MetacatQueryExamples.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Template for minimal metadata for a raw data file" href="template_input.html" />
+    <link rel="prev" title="Setting up metacat" href="setup.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="Related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="setup.html" title="Setting up metacat"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Metacat Query examples</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="metacat-query-examples">
+<h1>Metacat Query examples<a class="headerlink" href="#metacat-query-examples" title="Link to this heading">¶</a></h1>
+<blockquote>
+<div><p>This document includes examples of <cite>metacat</cite> queries</p>
+</div></blockquote>
+<section id="example-get-the-raw-data-from-given-protodune-sp-detector-runs">
+<h2>Example: Get the raw data from given protodune-sp detector runs<a class="headerlink" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs" title="Link to this heading">¶</a></h2>
+<ul>
+<li><p>metacat</p>
+<blockquote>
+<div><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>query<span class="w"> </span><span class="s2">&quot;files from dune:all where core.file_type=detector \</span>
+<span class="s2"> and core.run_type=&#39;protodune-sp&#39; and core.data_tier=raw \</span>
+<span class="s2"> and core.data_stream=physics and core.runs[any] in (5141,5143)&quot;</span>
+</pre></div>
+</div>
+</div></blockquote>
+<p>add <cite>–summary</cite> or <cite>-s</cite> after query if you want just the # of files</p>
+<p><em>Notes:</em></p>
+<ul class="simple">
+<li><p><em>things run faster if you ask for files from a known dataset like `dune:all`</em></p></li>
+<li><p><em>core.runs[any] means check any of the runs associated with the file for being 5141</em></p></li>
+<li><p><em>core.runs[any] in (5141, 5142, 5147) - any of these 3 runs</em></p></li>
+<li><p><em>core.runs[any] = 5141- single run, equivalent: 5141 in core.runs</em></p></li>
+<li><p><em>5141 in core.runs</em> also works</p></li>
+<li><p><em>you can ask for multiple runs by using the `in (X,Y)` syntax</em></p></li>
+</ul>
+</li>
+</ul>
+</section>
+<section id="example-save-a-dataset-or-definition-query">
+<h2>Example: Save a dataset or definition query<a class="headerlink" href="#example-save-a-dataset-or-definition-query" title="Link to this heading">¶</a></h2>
+<p>If you are interested in everything physics from <cite>protodune-sp</cite>, you might want to save a generic dataset or query which you can then reuse in further filtered queries.  Then as you narrow thing down you can build additional datasets.</p>
+<ul>
+<li><p>metacat</p>
+<p>To run a MQL query and create a new dataset with the query results:</p>
+<blockquote>
+<div><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>dataset<span class="w"> </span>create<span class="w"> </span>-f<span class="w"> </span><span class="s2">&quot;files from dune:all where \</span>
+<span class="s2">...&quot;</span><span class="w"> </span>&lt;dataset_namespace&gt;:&lt;dataset_name&gt;
+</pre></div>
+</div>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>dataset<span class="w"> </span>create<span class="w"> </span>-f<span class="w"> </span>@file_with_mql_query.txt<span class="w"> </span><span class="se">\</span>
+&lt;dataset_namespace&gt;:&lt;dataset_name&gt;<span class="w"> </span>&lt;dataset<span class="w"> </span>description&gt;
+</pre></div>
+</div>
+</div></blockquote>
+<p>You likely need to ask for your own namespace or use namespace <cite>usertests</cite>.</p>
+<p>To run a query and add matching files to an existing dataset:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>dataset<span class="w"> </span>add-files<span class="w"> </span>-q<span class="w"> </span><span class="s2">&quot;files from dune:all where ...&quot;</span><span class="w"> </span>&lt;dataset_namespace&gt;:&lt;dataset_name&gt;
+
+metacat<span class="w"> </span>dataset<span class="w"> </span>add-files<span class="w"> </span>-q<span class="w"> </span>@file_with_mql_query.txt<span class="w"> </span>&lt;dataset_namespace&gt;:&lt;dataset_name&gt;
+</pre></div>
+</div>
+<p>check it by querying the files in the dataset</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>query<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;files from schellma:protodune-sp-physics-generic&quot;</span>
+
+metacat<span class="w"> </span>dataset<span class="w"> </span>show<span class="w"> </span>schellma:protodune-sp-physics-generic
+
+children<span class="w">                 </span>:
+created_timestamp<span class="w">        </span>:<span class="w"> </span><span class="m">2022</span>-10-08<span class="w"> </span><span class="m">11</span>:41:54
+creator<span class="w">                  </span>:<span class="w"> </span>schellma
+description<span class="w">              </span>:<span class="w"> </span>files<span class="w"> </span>from<span class="w"> </span>dune:all<span class="w"> </span>where<span class="w"> </span>core.file_type<span class="o">=</span>detector<span class="w"> </span>and<span class="w"> </span>core.run_type<span class="o">=</span><span class="s1">&#39;protodune-sp&#39;</span><span class="w"> </span>and<span class="w"> </span>core.data_stream<span class="o">=</span>physics
+file_count<span class="w">               </span>:<span class="w"> </span><span class="m">772631</span>
+file_meta_requirements<span class="w">   </span>:<span class="w"> </span><span class="o">{}</span>
+frozen<span class="w">                   </span>:<span class="w"> </span>False
+metadata<span class="w">                 </span>:<span class="w"> </span><span class="o">{}</span>
+monotonic<span class="w">                </span>:<span class="w"> </span>False
+name<span class="w">                     </span>:<span class="w"> </span>protodune-sp-physics-generic
+namespace<span class="w">                </span>:<span class="w"> </span>schellma
+parents<span class="w">                  </span>:
+</pre></div>
+</div>
+<p>You can then ask for the subset from a particular data tier and run number.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>query<span class="w"> </span><span class="s2">&quot;files from schellma:protodune-sp-physics-generic \</span>
+<span class="s2">where core.runs[all]=5141 and core.data_tier=raw&quot;</span>
+</pre></div>
+</div>
+</li>
+</ul>
+</section>
+<section id="find-only-the-files-not-processed-with-a-version-of-code">
+<h2>Find only the files not processed with a version of code<a class="headerlink" href="#find-only-the-files-not-processed-with-a-version-of-code" title="Link to this heading">¶</a></h2>
+<ul>
+<li><p>metacat</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>metacat<span class="w"> </span>query<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;files from schellma:protodune-sp-physics-generic \</span>
+<span class="s2">where core.data_tier=raw and 5141 in core.runs -  parents(files \</span>
+<span class="s2">from schellma:protodune-sp-physics-generic where 5141 in core.runs \</span>
+<span class="s2">and core.data_tier=&#39;full-reconstructed&#39; and core.application.version~&#39;v08_27_.*&#39;)&quot;</span>
+
+<span class="m">12</span><span class="w"> </span>files
+</pre></div>
+</div>
+</li>
+</ul>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Metacat Query examples</a><ul>
+<li><a class="reference internal" href="#example-get-the-raw-data-from-given-protodune-sp-detector-runs">Example: Get the raw data from given protodune-sp detector runs</a></li>
+<li><a class="reference internal" href="#example-save-a-dataset-or-definition-query">Example: Save a dataset or definition query</a></li>
+<li><a class="reference internal" href="#find-only-the-files-not-processed-with-a-version-of-code">Find only the files not processed with a version of code</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="setup.html"
+                          title="previous chapter">Setting up metacat</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="template_input.html"
+                          title="next chapter">Template for minimal metadata for a raw data file</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="_sources/MetacatQueryExamples.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="Related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="template_input.html" title="Template for minimal metadata for a raw data file"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="setup.html" title="Setting up metacat"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">DataCatalogDocs 0.4 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Metacat Query examples</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+    &#169; Copyright 2023, Fermi National Accelerator Laboratory.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
+    </div>
+  </body>
+</html>
